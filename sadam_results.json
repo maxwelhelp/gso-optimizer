@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "results": {
+    "ReLU": {
+      "kink": 0.312969,
+      "away": 0.0,
+      "ratio": 312968883.9
+    },
+    "GELU": {
+      "kink": 0.0,
+      "away": 0.0,
+      "ratio": 0.0
+    },
+    "SiLU": {
+      "kink": 0.0,
+      "away": 0.0,
+      "ratio": 0.0
+    },
+    "Tanh": {
+      "kink": 0.0,
+      "away": 0.0,
+      "ratio": 0.2
+    }
+  }
+}

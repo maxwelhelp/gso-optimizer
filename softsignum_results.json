@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "results": {
+    "sign": {
+      "final_mse": 63.643,
+      "tail_mean": 58.5912,
+      "tail_std": 4.1484,
+      "oscillation": 13.2048
+    },
+    "soft": {
+      "final_mse": 5.357,
+      "tail_mean": 4.7643,
+      "tail_std": 0.3322,
+      "oscillation": 1.1368
+    }
+  }
+}
