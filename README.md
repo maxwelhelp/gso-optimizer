@@ -2,6 +2,10 @@
 
 **GSOv3c: +3.1% accuracy vs AdamW with flat momentum + SoftSignum + LGI probe.**
 
+* **📖 Article [RU]:** [Theory and Implementation Details](https://synthcore.org/gsov3c-kak-my-zamenili-adamw-i-poluchili-3-1-tochnost/)
+* **📺 Video Explanation [RU]:**
+[![GSOv3c Optimizer](https://img.youtube.com/vi/-_g8R36Eyd0/maxresdefault.jpg)](https://youtu.be/-_g8R36Eyd0)
+
 ## Key Result
 
 | Optimizer | CIFAR-10 (5 ep) | Speed | Notes |
